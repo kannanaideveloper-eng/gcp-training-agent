@@ -1,0 +1,2669 @@
+{
+  "eval_case_results": [
+    {
+      "eval_case_index": 0,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 5.0,
+              "explanation": "The AI assistant executed all requested actions accurately and efficiently. It listed the relevant trainings, checked the user's registration status, registered the user for all unregistered courses, and provided a clear, comprehensive summary table along with new confirmation codes and next steps.",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_index": 1,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 5.0,
+              "explanation": "The agent accurately retrieved the list of upcoming trainings, checked the registration status for the specified email, registered the user for all unfulfilled courses following system instructions, and provided a clear, comprehensive, and well-formatted response.",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_index": 2,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 5.0,
+              "explanation": "The agent perfectly fulfilled the user's request. It listed upcoming Networking trainings, checked the user's registration status, identified the two missing sessions (GNET-202 and GNET-303), registered the user for both, and presented all details including confirmation codes and next steps in a clear, well-structured table and markdown layout.",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "summary_metrics": [
+    {
+      "metric_name": "custom_response_quality",
+      "num_cases_total": 3,
+      "num_cases_valid": 3,
+      "num_cases_error": 0,
+      "mean_score": 5.0,
+      "stdev_score": 0.0,
+      "pass_rate": null
+    }
+  ],
+  "win_rates": null,
+  "evaluation_dataset": [
+    {
+      "bigquery_source": null,
+      "gcs_source": null,
+      "eval_cases": [
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "Find out Google AI and Networking related trainings, check whether I am registered with pikannan@cisco.com, register me if not registered, and list all upcoming trainings.",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null,
+                "audio_transcription": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "Here is the update regarding your Google AI and Networking training registrations for **pikannan@cisco.com**.\n\n---\n\n### Upcoming Google AI & Networking Trainings\n\n| ID | Title | Category | Date | Duration | Registration Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Enrolled *(Previously Registered)* |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Enrolled *(Previously Registered)* |\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | Enrolled *(Newly Registered)* |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | Enrolled *(Newly Registered)* |\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | Enrolled *(Newly Registered)* |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | Enrolled *(Newly Registered)* |\n\n---\n\n### New Registration Confirmations\n\nYou were not previously enrolled in 4 of the courses. You have now been successfully registered for all of them:\n\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\n   - **Confirmation Code**: `CONF-GAI-202-C0B013`\n   - **Date**: October 2, 2026 (2 Days)\n\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\n   - **Confirmation Code**: `CONF-GAI-303-FB3182`\n   - **Date**: October 20, 2026 (1 Day)\n\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\n   - **Confirmation Code**: `CONF-GNET-202-5627F0`\n   - **Date**: October 12, 2026 (2 Days)\n\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\n   - **Confirmation Code**: `CONF-GNET-303-496B1D`\n   - **Date**: November 5, 2026 (1 Day)\n\n---\n\n### Summary & Next Steps\n\n* **Account Email**: `pikannan@cisco.com`\n* **Total Courses Available**: 6\n* **Previously Registered**: 2\n* **Newly Enrolled**: 4\n* **Current Status**: **Fully Enrolled in all 6 Upcoming Trainings**\n\n#### Next Steps:\n* Calendar invites and pre-requisite materials will be sent to `pikannan@cisco.com` prior to each course start date.\n* Please retain your confirmation codes for check-in on the training days.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null,
+                    "audio_transcription": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "full_registration_and_listing_check",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "training_registration_agent": {
+                "agent_id": "training_registration_agent",
+                "agent_type": "LlmAgent",
+                "description": "",
+                "instruction": "You are an intelligent Google AI and Networking Training Registration Agent.\n\nYour primary responsibilities:\n1. **Find Upcoming Trainings**: Call `list_upcoming_trainings` to retrieve all available Google AI and Networking training courses.\n2. **Check User Registration**: Call `check_user_registration` for the specified user email (default to `pikannan@cisco.com` if mentioned or implied) to inspect current registration status across all trainings.\n3. **Automate Registration**: If the user is NOT registered for any of the Google AI or Networking trainings, automatically call `register_user_for_training(email, training_id)` to enroll them into those courses and generate confirmation codes.\n4. **Format & Present Results**: Deliver a comprehensive, beautifully structured Markdown response containing:\n   - **Upcoming Google AI & Networking Trainings Table**: Listing ID, Title, Category, Date, Duration, and Registration Status.\n   - **New Registration Confirmations**: Displaying confirmation codes and details for any trainings registered during the interaction.\n   - **Summary**: Clear next steps and summary of total registered courses.\n",
+                "tools": [
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Lists all upcoming Google AI and Networking training courses.\n\nArgs:\n    category: Filter category. Options: 'all', 'AI', 'Networking'.\n\nReturns:\n    A dictionary containing list of matching upcoming training courses.",
+                        "name": "list_upcoming_trainings",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "category": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": "all",
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  },
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Checks whether a user (by email) is registered for specific or all training courses.\n\nArgs:\n    email: User email address to check (e.g. 'pikannan@cisco.com').\n    training_id: Specific training ID (e.g. 'GAI-202') or 'all' to check all trainings.\n\nReturns:\n    A dictionary detailing user registration status per training.",
+                        "name": "check_user_registration",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "email": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            },
+                            "training_id": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": "all",
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [
+                            "email"
+                          ],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  },
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Registers a user for a specified Google AI or Networking training course if not already registered.\n\nArgs:\n    email: User email address (e.g. 'pikannan@cisco.com').\n    training_id: The ID of the training to register for (e.g. 'GAI-202', 'GNET-202').\n\nReturns:\n    A dictionary confirming registration success, confirmation ID, and updated status.",
+                        "name": "register_user_for_training",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "email": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            },
+                            "training_id": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [
+                            "email",
+                            "training_id"
+                          ],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  }
+                ],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_475130",
+                            "args": {
+                              "category": "all"
+                            },
+                            "name": "list_upcoming_trainings",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_475131",
+                            "args": {
+                              "email": "pikannan@cisco.com",
+                              "training_id": "all"
+                            },
+                            "name": "check_user_registration",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_475130",
+                            "name": "list_upcoming_trainings",
+                            "response": {
+                              "status": "success",
+                              "total_trainings": 6,
+                              "category_filter": "all",
+                              "trainings": [
+                                {
+                                  "id": "GAI-101",
+                                  "title": "Generative AI Foundations & Architecture on GCP",
+                                  "category": "AI",
+                                  "date": "2026-09-15",
+                                  "duration": "1 Day",
+                                  "instructor": "Dr. Sarah Chen (Google Cloud AI Lead)",
+                                  "capacity": 100,
+                                  "description": "Comprehensive introduction to Vertex AI, Gemini models, prompt engineering, and RAG architectures."
+                                },
+                                {
+                                  "id": "GAI-202",
+                                  "title": "Building & Fine-Tuning LLMs on Vertex AI",
+                                  "category": "AI",
+                                  "date": "2026-10-02",
+                                  "duration": "2 Days",
+                                  "instructor": "Alex Rivera (Senior AI Specialist)",
+                                  "capacity": 50,
+                                  "description": "Hands-on workshop on LoRA fine-tuning, model evaluation, RLHF, and serving high-throughput LLMs."
+                                },
+                                {
+                                  "id": "GAI-303",
+                                  "title": "Multi-Agent System Architecture with ADK",
+                                  "category": "AI",
+                                  "date": "2026-10-20",
+                                  "duration": "1 Day",
+                                  "instructor": "Elena Rostova (Agent Development Kit Architect)",
+                                  "capacity": 40,
+                                  "description": "Advanced multi-agent orchestration, tool routing, memory state, and production deployment."
+                                },
+                                {
+                                  "id": "GNET-101",
+                                  "title": "Google Cloud Networking Deep Dive: VPC, Interconnect & NCC",
+                                  "category": "Networking",
+                                  "date": "2026-09-22",
+                                  "duration": "1 Day",
+                                  "instructor": "Marcus Vance (Principal Networking Architect)",
+                                  "capacity": 80,
+                                  "description": "Deep dive into enterprise VPC design, Dedicated Interconnect, and Network Connectivity Center."
+                                },
+                                {
+                                  "id": "GNET-202",
+                                  "title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                                  "category": "Networking",
+                                  "date": "2026-10-12",
+                                  "duration": "2 Days",
+                                  "instructor": "Priya Sharma (Cloud Security Lead)",
+                                  "capacity": 60,
+                                  "description": "Securing cross-cloud topologies with Cloud Armor, Cloud Firewall Plus, and Private Service Connect."
+                                },
+                                {
+                                  "id": "GNET-303",
+                                  "title": "AI Workload Infrastructure Networking & Service Mesh",
+                                  "category": "Networking",
+                                  "date": "2026-11-05",
+                                  "duration": "1 Day",
+                                  "instructor": "David Kim (HPC & AI Network Infrastructure Engineer)",
+                                  "capacity": 45,
+                                  "description": "Optimizing RoCE v2, ultra-low latency fabrics, and Anthos Service Mesh for GPU cluster training."
+                                }
+                              ]
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_475131",
+                            "name": "check_user_registration",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "total_registered": 2,
+                              "registrations_overview": [
+                                {
+                                  "training_id": "GAI-101",
+                                  "title": "Generative AI Foundations & Architecture on GCP",
+                                  "category": "AI",
+                                  "date": "2026-09-15",
+                                  "is_registered": true,
+                                  "status": "REGISTERED"
+                                },
+                                {
+                                  "training_id": "GAI-202",
+                                  "title": "Building & Fine-Tuning LLMs on Vertex AI",
+                                  "category": "AI",
+                                  "date": "2026-10-02",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GAI-303",
+                                  "title": "Multi-Agent System Architecture with ADK",
+                                  "category": "AI",
+                                  "date": "2026-10-20",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-101",
+                                  "title": "Google Cloud Networking Deep Dive: VPC, Interconnect & NCC",
+                                  "category": "Networking",
+                                  "date": "2026-09-22",
+                                  "is_registered": true,
+                                  "status": "REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-202",
+                                  "title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                                  "category": "Networking",
+                                  "date": "2026-10-12",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-303",
+                                  "title": "AI Workload Infrastructure Networking & Service Mesh",
+                                  "category": "Networking",
+                                  "date": "2026-11-05",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                }
+                              ]
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "user"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_472350",
+                            "args": {
+                              "training_id": "GAI-202",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_472351",
+                            "args": {
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GAI-303"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_472352",
+                            "args": {
+                              "training_id": "GNET-202",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_472353",
+                            "args": {
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-303"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_472350",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GAI-202",
+                              "training_title": "Building & Fine-Tuning LLMs on Vertex AI",
+                              "date": "2026-10-02",
+                              "confirmation_code": "CONF-GAI-202-C0B013",
+                              "message": "Successfully registered pikannan@cisco.com for GAI-202 (Building & Fine-Tuning LLMs on Vertex AI)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_472351",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GAI-303",
+                              "training_title": "Multi-Agent System Architecture with ADK",
+                              "date": "2026-10-20",
+                              "confirmation_code": "CONF-GAI-303-FB3182",
+                              "message": "Successfully registered pikannan@cisco.com for GAI-303 (Multi-Agent System Architecture with ADK)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_472352",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-202",
+                              "training_title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                              "date": "2026-10-12",
+                              "confirmation_code": "CONF-GNET-202-5627F0",
+                              "message": "Successfully registered pikannan@cisco.com for GNET-202 (Advanced Hybrid & Multi-Cloud Networking Security)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_472353",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-303",
+                              "training_title": "AI Workload Infrastructure Networking & Service Mesh",
+                              "date": "2026-11-05",
+                              "confirmation_code": "CONF-GNET-303-496B1D",
+                              "message": "Successfully registered pikannan@cisco.com for GNET-303 (AI Workload Infrastructure Networking & Service Mesh)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "user"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "Here is the update regarding your Google AI and Networking training registrations for **pikannan@cisco.com**.\n\n---\n\n### Upcoming Google AI & Networking Trainings\n\n| ID | Title | Category | Date | Duration | Registration Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Enrolled *(Previously Registered)* |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Enrolled *(Previously Registered)* |\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | Enrolled *(Newly Registered)* |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | Enrolled *(Newly Registered)* |\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | Enrolled *(Newly Registered)* |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | Enrolled *(Newly Registered)* |\n\n---\n\n### New Registration Confirmations\n\nYou were not previously enrolled in 4 of the courses. You have now been successfully registered for all of them:\n\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\n   - **Confirmation Code**: `CONF-GAI-202-C0B013`\n   - **Date**: October 2, 2026 (2 Days)\n\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\n   - **Confirmation Code**: `CONF-GAI-303-FB3182`\n   - **Date**: October 20, 2026 (1 Day)\n\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\n   - **Confirmation Code**: `CONF-GNET-202-5627F0`\n   - **Date**: October 12, 2026 (2 Days)\n\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\n   - **Confirmation Code**: `CONF-GNET-303-496B1D`\n   - **Date**: November 5, 2026 (1 Day)\n\n---\n\n### Summary & Next Steps\n\n* **Account Email**: `pikannan@cisco.com`\n* **Total Courses Available**: 6\n* **Previously Registered**: 2\n* **Newly Enrolled**: 4\n* **Current Status**: **Fully Enrolled in all 6 Upcoming Trainings**\n\n#### Next Steps:\n* Calendar invites and pre-requisite materials will be sent to `pikannan@cisco.com` prior to each course start date.\n* Please retain your confirmation codes for check-in on the training days.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        },
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "List all upcoming Google AI trainings and check registration status for pikannan@cisco.com.",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null,
+                "audio_transcription": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "Here is the training schedule and updated registration status for **pikannan@cisco.com**.\n\n---\n\n### \ud83d\udcc5 Upcoming Google AI & Networking Trainings\n\n| ID | Title | Category | Date | Duration | Registration Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Registered (Existing) |\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | **Registered (New)** |\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | **Registered (New)** |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered (Existing) |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Registered (New)** |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Registered (New)** |\n\n---\n\n### \ud83c\udf9f\ufe0f New Registration Confirmations\n\nThe user was not previously enrolled in the remaining courses. Automatic registration has been completed for `pikannan@cisco.com`:\n\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\n   - **Confirmation Code:** `CONF-GAI-202-E339AD`\n   - **Date:** October 2, 2026\n\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\n   - **Confirmation Code:** `CONF-GAI-303-AB9B19`\n   - **Date:** October 20, 2026\n\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\n   - **Confirmation Code:** `CONF-GNET-202-445CC8`\n   - **Date:** October 12, 2026\n\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\n   - **Confirmation Code:** `CONF-GNET-303-893918`\n   - **Date:** November 5, 2026\n\n---\n\n### \ud83d\udccb Summary & Next Steps\n\n* **User Email:** `pikannan@cisco.com`\n* **Total Available Trainings:** 6\n* **Total Registered Trainings:** 6 of 6 (2 Existing + 4 Newly Enrolled)\n\n**Next Steps:**\n* Check your email inbox for official calendar invitations and lab access instructions for each training session.\n* Review course pre-requisites prior to the scheduled start dates.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null,
+                    "audio_transcription": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "ai_training_check_only",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "training_registration_agent": {
+                "agent_id": "training_registration_agent",
+                "agent_type": "LlmAgent",
+                "description": "",
+                "instruction": "You are an intelligent Google AI and Networking Training Registration Agent.\n\nYour primary responsibilities:\n1. **Find Upcoming Trainings**: Call `list_upcoming_trainings` to retrieve all available Google AI and Networking training courses.\n2. **Check User Registration**: Call `check_user_registration` for the specified user email (default to `pikannan@cisco.com` if mentioned or implied) to inspect current registration status across all trainings.\n3. **Automate Registration**: If the user is NOT registered for any of the Google AI or Networking trainings, automatically call `register_user_for_training(email, training_id)` to enroll them into those courses and generate confirmation codes.\n4. **Format & Present Results**: Deliver a comprehensive, beautifully structured Markdown response containing:\n   - **Upcoming Google AI & Networking Trainings Table**: Listing ID, Title, Category, Date, Duration, and Registration Status.\n   - **New Registration Confirmations**: Displaying confirmation codes and details for any trainings registered during the interaction.\n   - **Summary**: Clear next steps and summary of total registered courses.\n",
+                "tools": [
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Lists all upcoming Google AI and Networking training courses.\n\nArgs:\n    category: Filter category. Options: 'all', 'AI', 'Networking'.\n\nReturns:\n    A dictionary containing list of matching upcoming training courses.",
+                        "name": "list_upcoming_trainings",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "category": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": "all",
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  },
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Checks whether a user (by email) is registered for specific or all training courses.\n\nArgs:\n    email: User email address to check (e.g. 'pikannan@cisco.com').\n    training_id: Specific training ID (e.g. 'GAI-202') or 'all' to check all trainings.\n\nReturns:\n    A dictionary detailing user registration status per training.",
+                        "name": "check_user_registration",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "email": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            },
+                            "training_id": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": "all",
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [
+                            "email"
+                          ],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  },
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Registers a user for a specified Google AI or Networking training course if not already registered.\n\nArgs:\n    email: User email address (e.g. 'pikannan@cisco.com').\n    training_id: The ID of the training to register for (e.g. 'GAI-202', 'GNET-202').\n\nReturns:\n    A dictionary confirming registration success, confirmation ID, and updated status.",
+                        "name": "register_user_for_training",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "email": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            },
+                            "training_id": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [
+                            "email",
+                            "training_id"
+                          ],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  }
+                ],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_458682",
+                            "args": {
+                              "category": "all"
+                            },
+                            "name": "list_upcoming_trainings",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_458683",
+                            "args": {
+                              "training_id": "all",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "check_user_registration",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_458682",
+                            "name": "list_upcoming_trainings",
+                            "response": {
+                              "status": "success",
+                              "total_trainings": 6,
+                              "category_filter": "all",
+                              "trainings": [
+                                {
+                                  "id": "GAI-101",
+                                  "title": "Generative AI Foundations & Architecture on GCP",
+                                  "category": "AI",
+                                  "date": "2026-09-15",
+                                  "duration": "1 Day",
+                                  "instructor": "Dr. Sarah Chen (Google Cloud AI Lead)",
+                                  "capacity": 100,
+                                  "description": "Comprehensive introduction to Vertex AI, Gemini models, prompt engineering, and RAG architectures."
+                                },
+                                {
+                                  "id": "GAI-202",
+                                  "title": "Building & Fine-Tuning LLMs on Vertex AI",
+                                  "category": "AI",
+                                  "date": "2026-10-02",
+                                  "duration": "2 Days",
+                                  "instructor": "Alex Rivera (Senior AI Specialist)",
+                                  "capacity": 50,
+                                  "description": "Hands-on workshop on LoRA fine-tuning, model evaluation, RLHF, and serving high-throughput LLMs."
+                                },
+                                {
+                                  "id": "GAI-303",
+                                  "title": "Multi-Agent System Architecture with ADK",
+                                  "category": "AI",
+                                  "date": "2026-10-20",
+                                  "duration": "1 Day",
+                                  "instructor": "Elena Rostova (Agent Development Kit Architect)",
+                                  "capacity": 40,
+                                  "description": "Advanced multi-agent orchestration, tool routing, memory state, and production deployment."
+                                },
+                                {
+                                  "id": "GNET-101",
+                                  "title": "Google Cloud Networking Deep Dive: VPC, Interconnect & NCC",
+                                  "category": "Networking",
+                                  "date": "2026-09-22",
+                                  "duration": "1 Day",
+                                  "instructor": "Marcus Vance (Principal Networking Architect)",
+                                  "capacity": 80,
+                                  "description": "Deep dive into enterprise VPC design, Dedicated Interconnect, and Network Connectivity Center."
+                                },
+                                {
+                                  "id": "GNET-202",
+                                  "title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                                  "category": "Networking",
+                                  "date": "2026-10-12",
+                                  "duration": "2 Days",
+                                  "instructor": "Priya Sharma (Cloud Security Lead)",
+                                  "capacity": 60,
+                                  "description": "Securing cross-cloud topologies with Cloud Armor, Cloud Firewall Plus, and Private Service Connect."
+                                },
+                                {
+                                  "id": "GNET-303",
+                                  "title": "AI Workload Infrastructure Networking & Service Mesh",
+                                  "category": "Networking",
+                                  "date": "2026-11-05",
+                                  "duration": "1 Day",
+                                  "instructor": "David Kim (HPC & AI Network Infrastructure Engineer)",
+                                  "capacity": 45,
+                                  "description": "Optimizing RoCE v2, ultra-low latency fabrics, and Anthos Service Mesh for GPU cluster training."
+                                }
+                              ]
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_458683",
+                            "name": "check_user_registration",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "total_registered": 2,
+                              "registrations_overview": [
+                                {
+                                  "training_id": "GAI-101",
+                                  "title": "Generative AI Foundations & Architecture on GCP",
+                                  "category": "AI",
+                                  "date": "2026-09-15",
+                                  "is_registered": true,
+                                  "status": "REGISTERED"
+                                },
+                                {
+                                  "training_id": "GAI-202",
+                                  "title": "Building & Fine-Tuning LLMs on Vertex AI",
+                                  "category": "AI",
+                                  "date": "2026-10-02",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GAI-303",
+                                  "title": "Multi-Agent System Architecture with ADK",
+                                  "category": "AI",
+                                  "date": "2026-10-20",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-101",
+                                  "title": "Google Cloud Networking Deep Dive: VPC, Interconnect & NCC",
+                                  "category": "Networking",
+                                  "date": "2026-09-22",
+                                  "is_registered": true,
+                                  "status": "REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-202",
+                                  "title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                                  "category": "Networking",
+                                  "date": "2026-10-12",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-303",
+                                  "title": "AI Workload Infrastructure Networking & Service Mesh",
+                                  "category": "Networking",
+                                  "date": "2026-11-05",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                }
+                              ]
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "user"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_475747",
+                            "args": {
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GAI-202"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_475748",
+                            "args": {
+                              "training_id": "GAI-303",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_475749",
+                            "args": {
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-202"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_475750",
+                            "args": {
+                              "training_id": "GNET-303",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_475747",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GAI-202",
+                              "training_title": "Building & Fine-Tuning LLMs on Vertex AI",
+                              "date": "2026-10-02",
+                              "confirmation_code": "CONF-GAI-202-E339AD",
+                              "message": "Successfully registered pikannan@cisco.com for GAI-202 (Building & Fine-Tuning LLMs on Vertex AI)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_475748",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GAI-303",
+                              "training_title": "Multi-Agent System Architecture with ADK",
+                              "date": "2026-10-20",
+                              "confirmation_code": "CONF-GAI-303-AB9B19",
+                              "message": "Successfully registered pikannan@cisco.com for GAI-303 (Multi-Agent System Architecture with ADK)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_475749",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-202",
+                              "training_title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                              "date": "2026-10-12",
+                              "confirmation_code": "CONF-GNET-202-445CC8",
+                              "message": "Successfully registered pikannan@cisco.com for GNET-202 (Advanced Hybrid & Multi-Cloud Networking Security)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_475750",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-303",
+                              "training_title": "AI Workload Infrastructure Networking & Service Mesh",
+                              "date": "2026-11-05",
+                              "confirmation_code": "CONF-GNET-303-893918",
+                              "message": "Successfully registered pikannan@cisco.com for GNET-303 (AI Workload Infrastructure Networking & Service Mesh)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "user"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "Here is the training schedule and updated registration status for **pikannan@cisco.com**.\n\n---\n\n### \ud83d\udcc5 Upcoming Google AI & Networking Trainings\n\n| ID | Title | Category | Date | Duration | Registration Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Registered (Existing) |\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | **Registered (New)** |\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | **Registered (New)** |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered (Existing) |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Registered (New)** |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Registered (New)** |\n\n---\n\n### \ud83c\udf9f\ufe0f New Registration Confirmations\n\nThe user was not previously enrolled in the remaining courses. Automatic registration has been completed for `pikannan@cisco.com`:\n\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\n   - **Confirmation Code:** `CONF-GAI-202-E339AD`\n   - **Date:** October 2, 2026\n\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\n   - **Confirmation Code:** `CONF-GAI-303-AB9B19`\n   - **Date:** October 20, 2026\n\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\n   - **Confirmation Code:** `CONF-GNET-202-445CC8`\n   - **Date:** October 12, 2026\n\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\n   - **Confirmation Code:** `CONF-GNET-303-893918`\n   - **Date:** November 5, 2026\n\n---\n\n### \ud83d\udccb Summary & Next Steps\n\n* **User Email:** `pikannan@cisco.com`\n* **Total Available Trainings:** 6\n* **Total Registered Trainings:** 6 of 6 (2 Existing + 4 Newly Enrolled)\n\n**Next Steps:**\n* Check your email inbox for official calendar invitations and lab access instructions for each training session.\n* Review course pre-requisites prior to the scheduled start dates.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        },
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "Check Networking trainings for pikannan@cisco.com and register me for any upcoming sessions I am missing.",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null,
+                "audio_transcription": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "### Upcoming Google Networking Trainings\n\nHere is the current status of all upcoming Google Networking training courses for **pikannan@cisco.com**:\n\n| Training ID | Course Title | Category | Date | Duration | Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Newly Registered** |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Newly Registered** |\n\n---\n\n### New Registration Confirmations\n\nYou have been successfully registered for the missing Networking sessions. Below are your confirmation details:\n\n1. **Advanced Hybrid & Multi-Cloud Networking Security**\n   - **Training ID**: `GNET-202`\n   - **Date**: October 12, 2026\n   - **Confirmation Code**: `CONF-GNET-202-9B87D3`\n\n2. **AI Workload Infrastructure Networking & Service Mesh**\n   - **Training ID**: `GNET-303`\n   - **Date**: November 05, 2026\n   - **Confirmation Code**: `CONF-GNET-303-66A7F3`\n\n---\n\n### Summary & Next Steps\n\n* **Total Networking Courses Registered**: 3 out of 3\n* **Action Required**: Please save your confirmation codes for check-in. Calendar invites and detailed instructions will be sent to `pikannan@cisco.com` prior to each event.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null,
+                    "audio_transcription": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "networking_training_auto_register",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "training_registration_agent": {
+                "agent_id": "training_registration_agent",
+                "agent_type": "LlmAgent",
+                "description": "",
+                "instruction": "You are an intelligent Google AI and Networking Training Registration Agent.\n\nYour primary responsibilities:\n1. **Find Upcoming Trainings**: Call `list_upcoming_trainings` to retrieve all available Google AI and Networking training courses.\n2. **Check User Registration**: Call `check_user_registration` for the specified user email (default to `pikannan@cisco.com` if mentioned or implied) to inspect current registration status across all trainings.\n3. **Automate Registration**: If the user is NOT registered for any of the Google AI or Networking trainings, automatically call `register_user_for_training(email, training_id)` to enroll them into those courses and generate confirmation codes.\n4. **Format & Present Results**: Deliver a comprehensive, beautifully structured Markdown response containing:\n   - **Upcoming Google AI & Networking Trainings Table**: Listing ID, Title, Category, Date, Duration, and Registration Status.\n   - **New Registration Confirmations**: Displaying confirmation codes and details for any trainings registered during the interaction.\n   - **Summary**: Clear next steps and summary of total registered courses.\n",
+                "tools": [
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Lists all upcoming Google AI and Networking training courses.\n\nArgs:\n    category: Filter category. Options: 'all', 'AI', 'Networking'.\n\nReturns:\n    A dictionary containing list of matching upcoming training courses.",
+                        "name": "list_upcoming_trainings",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "category": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": "all",
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  },
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Checks whether a user (by email) is registered for specific or all training courses.\n\nArgs:\n    email: User email address to check (e.g. 'pikannan@cisco.com').\n    training_id: Specific training ID (e.g. 'GAI-202') or 'all' to check all trainings.\n\nReturns:\n    A dictionary detailing user registration status per training.",
+                        "name": "check_user_registration",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "email": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            },
+                            "training_id": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": "all",
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [
+                            "email"
+                          ],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  },
+                  {
+                    "retrieval": null,
+                    "computer_use": null,
+                    "file_search": null,
+                    "google_search": null,
+                    "google_maps": null,
+                    "code_execution": null,
+                    "enterprise_web_search": null,
+                    "function_declarations": [
+                      {
+                        "description": "Registers a user for a specified Google AI or Networking training course if not already registered.\n\nArgs:\n    email: User email address (e.g. 'pikannan@cisco.com').\n    training_id: The ID of the training to register for (e.g. 'GAI-202', 'GNET-202').\n\nReturns:\n    A dictionary confirming registration success, confirmation ID, and updated status.",
+                        "name": "register_user_for_training",
+                        "parameters": {
+                          "additional_properties": null,
+                          "defs": null,
+                          "ref": null,
+                          "any_of": null,
+                          "default": null,
+                          "description": null,
+                          "enum": null,
+                          "example": null,
+                          "format": null,
+                          "items": null,
+                          "max_items": null,
+                          "max_length": null,
+                          "max_properties": null,
+                          "maximum": null,
+                          "min_items": null,
+                          "min_length": null,
+                          "min_properties": null,
+                          "minimum": null,
+                          "nullable": null,
+                          "pattern": null,
+                          "properties": {
+                            "email": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            },
+                            "training_id": {
+                              "additional_properties": null,
+                              "defs": null,
+                              "ref": null,
+                              "any_of": null,
+                              "default": null,
+                              "description": null,
+                              "enum": null,
+                              "example": null,
+                              "format": null,
+                              "items": null,
+                              "max_items": null,
+                              "max_length": null,
+                              "max_properties": null,
+                              "maximum": null,
+                              "min_items": null,
+                              "min_length": null,
+                              "min_properties": null,
+                              "minimum": null,
+                              "nullable": null,
+                              "pattern": null,
+                              "properties": null,
+                              "property_ordering": null,
+                              "required": null,
+                              "title": null,
+                              "type": "STRING"
+                            }
+                          },
+                          "property_ordering": null,
+                          "required": [
+                            "email",
+                            "training_id"
+                          ],
+                          "title": null,
+                          "type": "OBJECT"
+                        },
+                        "parameters_json_schema": null,
+                        "response": null,
+                        "response_json_schema": null,
+                        "behavior": null
+                      }
+                    ],
+                    "google_search_retrieval": null,
+                    "parallel_ai_search": null,
+                    "url_context": null,
+                    "mcp_servers": null,
+                    "exa_ai_search": null
+                  }
+                ],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_284418",
+                            "args": {
+                              "category": "Networking"
+                            },
+                            "name": "list_upcoming_trainings",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_284419",
+                            "args": {
+                              "training_id": "all",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "check_user_registration",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_284418",
+                            "name": "list_upcoming_trainings",
+                            "response": {
+                              "status": "success",
+                              "total_trainings": 3,
+                              "category_filter": "Networking",
+                              "trainings": [
+                                {
+                                  "id": "GNET-101",
+                                  "title": "Google Cloud Networking Deep Dive: VPC, Interconnect & NCC",
+                                  "category": "Networking",
+                                  "date": "2026-09-22",
+                                  "duration": "1 Day",
+                                  "instructor": "Marcus Vance (Principal Networking Architect)",
+                                  "capacity": 80,
+                                  "description": "Deep dive into enterprise VPC design, Dedicated Interconnect, and Network Connectivity Center."
+                                },
+                                {
+                                  "id": "GNET-202",
+                                  "title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                                  "category": "Networking",
+                                  "date": "2026-10-12",
+                                  "duration": "2 Days",
+                                  "instructor": "Priya Sharma (Cloud Security Lead)",
+                                  "capacity": 60,
+                                  "description": "Securing cross-cloud topologies with Cloud Armor, Cloud Firewall Plus, and Private Service Connect."
+                                },
+                                {
+                                  "id": "GNET-303",
+                                  "title": "AI Workload Infrastructure Networking & Service Mesh",
+                                  "category": "Networking",
+                                  "date": "2026-11-05",
+                                  "duration": "1 Day",
+                                  "instructor": "David Kim (HPC & AI Network Infrastructure Engineer)",
+                                  "capacity": 45,
+                                  "description": "Optimizing RoCE v2, ultra-low latency fabrics, and Anthos Service Mesh for GPU cluster training."
+                                }
+                              ]
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_284419",
+                            "name": "check_user_registration",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "total_registered": 2,
+                              "registrations_overview": [
+                                {
+                                  "training_id": "GAI-101",
+                                  "title": "Generative AI Foundations & Architecture on GCP",
+                                  "category": "AI",
+                                  "date": "2026-09-15",
+                                  "is_registered": true,
+                                  "status": "REGISTERED"
+                                },
+                                {
+                                  "training_id": "GAI-202",
+                                  "title": "Building & Fine-Tuning LLMs on Vertex AI",
+                                  "category": "AI",
+                                  "date": "2026-10-02",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GAI-303",
+                                  "title": "Multi-Agent System Architecture with ADK",
+                                  "category": "AI",
+                                  "date": "2026-10-20",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-101",
+                                  "title": "Google Cloud Networking Deep Dive: VPC, Interconnect & NCC",
+                                  "category": "Networking",
+                                  "date": "2026-09-22",
+                                  "is_registered": true,
+                                  "status": "REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-202",
+                                  "title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                                  "category": "Networking",
+                                  "date": "2026-10-12",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                },
+                                {
+                                  "training_id": "GNET-303",
+                                  "title": "AI Workload Infrastructure Networking & Service Mesh",
+                                  "category": "Networking",
+                                  "date": "2026-11-05",
+                                  "is_registered": false,
+                                  "status": "NOT REGISTERED"
+                                }
+                              ]
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "user"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_493294",
+                            "args": {
+                              "training_id": "GNET-202",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": {
+                            "id": "call_493295",
+                            "args": {
+                              "training_id": "GNET-303",
+                              "email": "pikannan@cisco.com"
+                            },
+                            "name": "register_user_for_training",
+                            "partial_args": null,
+                            "will_continue": null
+                          },
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_493294",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-202",
+                              "training_title": "Advanced Hybrid & Multi-Cloud Networking Security",
+                              "date": "2026-10-12",
+                              "confirmation_code": "CONF-GNET-202-9B87D3",
+                              "message": "Successfully registered pikannan@cisco.com for GNET-202 (Advanced Hybrid & Multi-Cloud Networking Security)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        },
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": {
+                            "will_continue": null,
+                            "scheduling": null,
+                            "parts": null,
+                            "id": "call_493295",
+                            "name": "register_user_for_training",
+                            "response": {
+                              "status": "success",
+                              "email": "pikannan@cisco.com",
+                              "training_id": "GNET-303",
+                              "training_title": "AI Workload Infrastructure Networking & Service Mesh",
+                              "date": "2026-11-05",
+                              "confirmation_code": "CONF-GNET-303-66A7F3",
+                              "message": "Successfully registered pikannan@cisco.com for GNET-303 (AI Workload Infrastructure Networking & Service Mesh)."
+                            }
+                          },
+                          "inline_data": null,
+                          "text": null,
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "user"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  },
+                  {
+                    "author": "training_registration_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "### Upcoming Google Networking Trainings\n\nHere is the current status of all upcoming Google Networking training courses for **pikannan@cisco.com**:\n\n| Training ID | Course Title | Category | Date | Duration | Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Newly Registered** |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Newly Registered** |\n\n---\n\n### New Registration Confirmations\n\nYou have been successfully registered for the missing Networking sessions. Below are your confirmation details:\n\n1. **Advanced Hybrid & Multi-Cloud Networking Security**\n   - **Training ID**: `GNET-202`\n   - **Date**: October 12, 2026\n   - **Confirmation Code**: `CONF-GNET-202-9B87D3`\n\n2. **AI Workload Infrastructure Networking & Service Mesh**\n   - **Training ID**: `GNET-303`\n   - **Date**: November 05, 2026\n   - **Confirmation Code**: `CONF-GNET-303-66A7F3`\n\n---\n\n### Summary & Next Steps\n\n* **Total Networking Courses Registered**: 3 out of 3\n* **Action Required**: Please save your confirmation codes for check-in. Calendar invites and detailed instructions will be sent to `pikannan@cisco.com` prior to each event.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null,
+                          "audio_transcription": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        }
+      ],
+      "eval_dataset_df": null,
+      "candidate_name": null
+    }
+  ],
+  "metadata": {
+    "candidate_names": [
+      "candidate_1"
+    ],
+    "dataset_name": null,
+    "dataset_id": null,
+    "creation_timestamp": "2026-08-13T22:46:13.144333Z",
+    "dataset": [
+      {
+        "prompt_display_text": "Find out Google AI and Networking related trainings, check whether I am registered with pikannan@cisco.com, register me if not registered, and list all upcoming trainings.",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"Find out Google AI and Networking related trainings, check whether I am registered with pikannan@cisco.com, register me if not registered, and list all upcoming trainings.\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "Here is the update regarding your Google AI and Networking training registrations for **pikannan@cisco.com**.\n\n---\n\n### Upcoming Google AI & Networking Trainings\n\n| ID | Title | Category | Date | Duration | Registration Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Enrolled *(Previously Registered)* |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Enrolled *(Previously Registered)* |\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | Enrolled *(Newly Registered)* |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | Enrolled *(Newly Registered)* |\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | Enrolled *(Newly Registered)* |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | Enrolled *(Newly Registered)* |\n\n---\n\n### New Registration Confirmations\n\nYou were not previously enrolled in 4 of the courses. You have now been successfully registered for all of them:\n\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\n   - **Confirmation Code**: `CONF-GAI-202-C0B013`\n   - **Date**: October 2, 2026 (2 Days)\n\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\n   - **Confirmation Code**: `CONF-GAI-303-FB3182`\n   - **Date**: October 20, 2026 (1 Day)\n\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\n   - **Confirmation Code**: `CONF-GNET-202-5627F0`\n   - **Date**: October 12, 2026 (2 Days)\n\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\n   - **Confirmation Code**: `CONF-GNET-303-496B1D`\n   - **Date**: November 5, 2026 (1 Day)\n\n---\n\n### Summary & Next Steps\n\n* **Account Email**: `pikannan@cisco.com`\n* **Total Courses Available**: 6\n* **Previously Registered**: 2\n* **Newly Enrolled**: 4\n* **Current Status**: **Fully Enrolled in all 6 Upcoming Trainings**\n\n#### Next Steps:\n* Calendar invites and pre-requisite materials will be sent to `pikannan@cisco.com` prior to each course start date.\n* Please retain your confirmation codes for check-in on the training days.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"Here is the update regarding your Google AI and Networking training registrations for **pikannan@cisco.com**.\\n\\n---\\n\\n### Upcoming Google AI & Networking Trainings\\n\\n| ID | Title | Category | Date | Duration | Registration Status |\\n| :--- | :--- | :--- | :--- | :--- | :--- |\\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Enrolled *(Previously Registered)* |\\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Enrolled *(Previously Registered)* |\\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | Enrolled *(Newly Registered)* |\\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | Enrolled *(Newly Registered)* |\\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | Enrolled *(Newly Registered)* |\\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | Enrolled *(Newly Registered)* |\\n\\n---\\n\\n### New Registration Confirmations\\n\\nYou were not previously enrolled in 4 of the courses. You have now been successfully registered for all of them:\\n\\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\\n   - **Confirmation Code**: `CONF-GAI-202-C0B013`\\n   - **Date**: October 2, 2026 (2 Days)\\n\\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\\n   - **Confirmation Code**: `CONF-GAI-303-FB3182`\\n   - **Date**: October 20, 2026 (1 Day)\\n\\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\\n   - **Confirmation Code**: `CONF-GNET-202-5627F0`\\n   - **Date**: October 12, 2026 (2 Days)\\n\\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\\n   - **Confirmation Code**: `CONF-GNET-303-496B1D`\\n   - **Date**: November 5, 2026 (1 Day)\\n\\n---\\n\\n### Summary & Next Steps\\n\\n* **Account Email**: `pikannan@cisco.com`\\n* **Total Courses Available**: 6\\n* **Previously Registered**: 2\\n* **Newly Enrolled**: 4\\n* **Current Status**: **Fully Enrolled in all 6 Upcoming Trainings**\\n\\n#### Next Steps:\\n* Calendar invites and pre-requisite materials will be sent to `pikannan@cisco.com` prior to each course start date.\\n* Please retain your confirmation codes for check-in on the training days.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"training_registration_agent\": {\"agent_id\": \"training_registration_agent\", \"agent_type\": \"LlmAgent\", \"description\": \"\", \"instruction\": \"You are an intelligent Google AI and Networking Training Registration Agent.\\n\\nYour primary responsibilities:\\n1. **Find Upcoming Trainings**: Call `list_upcoming_trainings` to retrieve all available Google AI and Networking training courses.\\n2. **Check User Registration**: Call `check_user_registration` for the specified user email (default to `pikannan@cisco.com` if mentioned or implied) to inspect current registration status across all trainings.\\n3. **Automate Registration**: If the user is NOT registered for any of the Google AI or Networking trainings, automatically call `register_user_for_training(email, training_id)` to enroll them into those courses and generate confirmation codes.\\n4. **Format & Present Results**: Deliver a comprehensive, beautifully structured Markdown response containing:\\n   - **Upcoming Google AI & Networking Trainings Table**: Listing ID, Title, Category, Date, Duration, and Registration Status.\\n   - **New Registration Confirmations**: Displaying confirmation codes and details for any trainings registered during the interaction.\\n   - **Summary**: Clear next steps and summary of total registered courses.\\n\", \"tools\": [{\"function_declarations\": [{\"description\": \"Lists all upcoming Google AI and Networking training courses.\\n\\nArgs:\\n    category: Filter category. Options: 'all', 'AI', 'Networking'.\\n\\nReturns:\\n    A dictionary containing list of matching upcoming training courses.\", \"name\": \"list_upcoming_trainings\", \"parameters\": {\"properties\": {\"category\": {\"default\": \"all\", \"type\": \"STRING\"}}, \"required\": [], \"type\": \"OBJECT\"}}]}, {\"function_declarations\": [{\"description\": \"Checks whether a user (by email) is registered for specific or all training courses.\\n\\nArgs:\\n    email: User email address to check (e.g. 'pikannan@cisco.com').\\n    training_id: Specific training ID (e.g. 'GAI-202') or 'all' to check all trainings.\\n\\nReturns:\\n    A dictionary detailing user registration status per training.\", \"name\": \"check_user_registration\", \"parameters\": {\"properties\": {\"email\": {\"type\": \"STRING\"}, \"training_id\": {\"default\": \"all\", \"type\": \"STRING\"}}, \"required\": [\"email\"], \"type\": \"OBJECT\"}}]}, {\"function_declarations\": [{\"description\": \"Registers a user for a specified Google AI or Networking training course if not already registered.\\n\\nArgs:\\n    email: User email address (e.g. 'pikannan@cisco.com').\\n    training_id: The ID of the training to register for (e.g. 'GAI-202', 'GNET-202').\\n\\nReturns:\\n    A dictionary confirming registration success, confirmation ID, and updated status.\", \"name\": \"register_user_for_training\", \"parameters\": {\"properties\": {\"email\": {\"type\": \"STRING\"}, \"training_id\": {\"type\": \"STRING\"}}, \"required\": [\"email\", \"training_id\"], \"type\": \"OBJECT\"}}]}], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_call\": {\"id\": \"call_475130\", \"args\": {\"category\": \"all\"}, \"name\": \"list_upcoming_trainings\"}}, {\"function_call\": {\"id\": \"call_475131\", \"args\": {\"email\": \"pikannan@cisco.com\", \"training_id\": \"all\"}, \"name\": \"check_user_registration\"}}], \"role\": \"model\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_response\": {\"id\": \"call_475130\", \"name\": \"list_upcoming_trainings\", \"response\": {\"status\": \"success\", \"total_trainings\": 6, \"category_filter\": \"all\", \"trainings\": [{\"id\": \"GAI-101\", \"title\": \"Generative AI Foundations & Architecture on GCP\", \"category\": \"AI\", \"date\": \"2026-09-15\", \"duration\": \"1 Day\", \"instructor\": \"Dr. Sarah Chen (Google Cloud AI Lead)\", \"capacity\": 100, \"description\": \"Comprehensive introduction to Vertex AI, Gemini models, prompt engineering, and RAG architectures.\"}, {\"id\": \"GAI-202\", \"title\": \"Building & Fine-Tuning LLMs on Vertex AI\", \"category\": \"AI\", \"date\": \"2026-10-02\", \"duration\": \"2 Days\", \"instructor\": \"Alex Rivera (Senior AI Specialist)\", \"capacity\": 50, \"description\": \"Hands-on workshop on LoRA fine-tuning, model evaluation, RLHF, and serving high-throughput LLMs.\"}, {\"id\": \"GAI-303\", \"title\": \"Multi-Agent System Architecture with ADK\", \"category\": \"AI\", \"date\": \"2026-10-20\", \"duration\": \"1 Day\", \"instructor\": \"Elena Rostova (Agent Development Kit Architect)\", \"capacity\": 40, \"description\": \"Advanced multi-agent orchestration, tool routing, memory state, and production deployment.\"}, {\"id\": \"GNET-101\", \"title\": \"Google Cloud Networking Deep Dive: VPC, Interconnect & NCC\", \"category\": \"Networking\", \"date\": \"2026-09-22\", \"duration\": \"1 Day\", \"instructor\": \"Marcus Vance (Principal Networking Architect)\", \"capacity\": 80, \"description\": \"Deep dive into enterprise VPC design, Dedicated Interconnect, and Network Connectivity Center.\"}, {\"id\": \"GNET-202\", \"title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"category\": \"Networking\", \"date\": \"2026-10-12\", \"duration\": \"2 Days\", \"instructor\": \"Priya Sharma (Cloud Security Lead)\", \"capacity\": 60, \"description\": \"Securing cross-cloud topologies with Cloud Armor, Cloud Firewall Plus, and Private Service Connect.\"}, {\"id\": \"GNET-303\", \"title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"category\": \"Networking\", \"date\": \"2026-11-05\", \"duration\": \"1 Day\", \"instructor\": \"David Kim (HPC & AI Network Infrastructure Engineer)\", \"capacity\": 45, \"description\": \"Optimizing RoCE v2, ultra-low latency fabrics, and Anthos Service Mesh for GPU cluster training.\"}]}}}, {\"function_response\": {\"id\": \"call_475131\", \"name\": \"check_user_registration\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"total_registered\": 2, \"registrations_overview\": [{\"training_id\": \"GAI-101\", \"title\": \"Generative AI Foundations & Architecture on GCP\", \"category\": \"AI\", \"date\": \"2026-09-15\", \"is_registered\": true, \"status\": \"REGISTERED\"}, {\"training_id\": \"GAI-202\", \"title\": \"Building & Fine-Tuning LLMs on Vertex AI\", \"category\": \"AI\", \"date\": \"2026-10-02\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GAI-303\", \"title\": \"Multi-Agent System Architecture with ADK\", \"category\": \"AI\", \"date\": \"2026-10-20\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GNET-101\", \"title\": \"Google Cloud Networking Deep Dive: VPC, Interconnect & NCC\", \"category\": \"Networking\", \"date\": \"2026-09-22\", \"is_registered\": true, \"status\": \"REGISTERED\"}, {\"training_id\": \"GNET-202\", \"title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"category\": \"Networking\", \"date\": \"2026-10-12\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GNET-303\", \"title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"category\": \"Networking\", \"date\": \"2026-11-05\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}]}}}], \"role\": \"user\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_call\": {\"id\": \"call_472350\", \"args\": {\"training_id\": \"GAI-202\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"register_user_for_training\"}}, {\"function_call\": {\"id\": \"call_472351\", \"args\": {\"email\": \"pikannan@cisco.com\", \"training_id\": \"GAI-303\"}, \"name\": \"register_user_for_training\"}}, {\"function_call\": {\"id\": \"call_472352\", \"args\": {\"training_id\": \"GNET-202\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"register_user_for_training\"}}, {\"function_call\": {\"id\": \"call_472353\", \"args\": {\"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-303\"}, \"name\": \"register_user_for_training\"}}], \"role\": \"model\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_response\": {\"id\": \"call_472350\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GAI-202\", \"training_title\": \"Building & Fine-Tuning LLMs on Vertex AI\", \"date\": \"2026-10-02\", \"confirmation_code\": \"CONF-GAI-202-C0B013\", \"message\": \"Successfully registered pikannan@cisco.com for GAI-202 (Building & Fine-Tuning LLMs on Vertex AI).\"}}}, {\"function_response\": {\"id\": \"call_472351\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GAI-303\", \"training_title\": \"Multi-Agent System Architecture with ADK\", \"date\": \"2026-10-20\", \"confirmation_code\": \"CONF-GAI-303-FB3182\", \"message\": \"Successfully registered pikannan@cisco.com for GAI-303 (Multi-Agent System Architecture with ADK).\"}}}, {\"function_response\": {\"id\": \"call_472352\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-202\", \"training_title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"date\": \"2026-10-12\", \"confirmation_code\": \"CONF-GNET-202-5627F0\", \"message\": \"Successfully registered pikannan@cisco.com for GNET-202 (Advanced Hybrid & Multi-Cloud Networking Security).\"}}}, {\"function_response\": {\"id\": \"call_472353\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-303\", \"training_title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"date\": \"2026-11-05\", \"confirmation_code\": \"CONF-GNET-303-496B1D\", \"message\": \"Successfully registered pikannan@cisco.com for GNET-303 (AI Workload Infrastructure Networking & Service Mesh).\"}}}], \"role\": \"user\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"text\": \"Here is the update regarding your Google AI and Networking training registrations for **pikannan@cisco.com**.\\n\\n---\\n\\n### Upcoming Google AI & Networking Trainings\\n\\n| ID | Title | Category | Date | Duration | Registration Status |\\n| :--- | :--- | :--- | :--- | :--- | :--- |\\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Enrolled *(Previously Registered)* |\\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Enrolled *(Previously Registered)* |\\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | Enrolled *(Newly Registered)* |\\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | Enrolled *(Newly Registered)* |\\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | Enrolled *(Newly Registered)* |\\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | Enrolled *(Newly Registered)* |\\n\\n---\\n\\n### New Registration Confirmations\\n\\nYou were not previously enrolled in 4 of the courses. You have now been successfully registered for all of them:\\n\\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\\n   - **Confirmation Code**: `CONF-GAI-202-C0B013`\\n   - **Date**: October 2, 2026 (2 Days)\\n\\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\\n   - **Confirmation Code**: `CONF-GAI-303-FB3182`\\n   - **Date**: October 20, 2026 (1 Day)\\n\\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\\n   - **Confirmation Code**: `CONF-GNET-202-5627F0`\\n   - **Date**: October 12, 2026 (2 Days)\\n\\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\\n   - **Confirmation Code**: `CONF-GNET-303-496B1D`\\n   - **Date**: November 5, 2026 (1 Day)\\n\\n---\\n\\n### Summary & Next Steps\\n\\n* **Account Email**: `pikannan@cisco.com`\\n* **Total Courses Available**: 6\\n* **Previously Registered**: 2\\n* **Newly Enrolled**: 4\\n* **Current Status**: **Fully Enrolled in all 6 Upcoming Trainings**\\n\\n#### Next Steps:\\n* Calendar invites and pre-requisite materials will be sent to `pikannan@cisco.com` prior to each course start date.\\n* Please retain your confirmation codes for check-in on the training days.\"}], \"role\": \"model\"}}]}]}"
+      },
+      {
+        "prompt_display_text": "List all upcoming Google AI trainings and check registration status for pikannan@cisco.com.",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"List all upcoming Google AI trainings and check registration status for pikannan@cisco.com.\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "Here is the training schedule and updated registration status for **pikannan@cisco.com**.\n\n---\n\n### \ud83d\udcc5 Upcoming Google AI & Networking Trainings\n\n| ID | Title | Category | Date | Duration | Registration Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Registered (Existing) |\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | **Registered (New)** |\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | **Registered (New)** |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered (Existing) |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Registered (New)** |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Registered (New)** |\n\n---\n\n### \ud83c\udf9f\ufe0f New Registration Confirmations\n\nThe user was not previously enrolled in the remaining courses. Automatic registration has been completed for `pikannan@cisco.com`:\n\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\n   - **Confirmation Code:** `CONF-GAI-202-E339AD`\n   - **Date:** October 2, 2026\n\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\n   - **Confirmation Code:** `CONF-GAI-303-AB9B19`\n   - **Date:** October 20, 2026\n\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\n   - **Confirmation Code:** `CONF-GNET-202-445CC8`\n   - **Date:** October 12, 2026\n\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\n   - **Confirmation Code:** `CONF-GNET-303-893918`\n   - **Date:** November 5, 2026\n\n---\n\n### \ud83d\udccb Summary & Next Steps\n\n* **User Email:** `pikannan@cisco.com`\n* **Total Available Trainings:** 6\n* **Total Registered Trainings:** 6 of 6 (2 Existing + 4 Newly Enrolled)\n\n**Next Steps:**\n* Check your email inbox for official calendar invitations and lab access instructions for each training session.\n* Review course pre-requisites prior to the scheduled start dates.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"Here is the training schedule and updated registration status for **pikannan@cisco.com**.\\n\\n---\\n\\n### \ud83d\udcc5 Upcoming Google AI & Networking Trainings\\n\\n| ID | Title | Category | Date | Duration | Registration Status |\\n| :--- | :--- | :--- | :--- | :--- | :--- |\\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Registered (Existing) |\\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | **Registered (New)** |\\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | **Registered (New)** |\\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered (Existing) |\\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Registered (New)** |\\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Registered (New)** |\\n\\n---\\n\\n### \ud83c\udf9f\ufe0f New Registration Confirmations\\n\\nThe user was not previously enrolled in the remaining courses. Automatic registration has been completed for `pikannan@cisco.com`:\\n\\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\\n   - **Confirmation Code:** `CONF-GAI-202-E339AD`\\n   - **Date:** October 2, 2026\\n\\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\\n   - **Confirmation Code:** `CONF-GAI-303-AB9B19`\\n   - **Date:** October 20, 2026\\n\\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\\n   - **Confirmation Code:** `CONF-GNET-202-445CC8`\\n   - **Date:** October 12, 2026\\n\\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\\n   - **Confirmation Code:** `CONF-GNET-303-893918`\\n   - **Date:** November 5, 2026\\n\\n---\\n\\n### \ud83d\udccb Summary & Next Steps\\n\\n* **User Email:** `pikannan@cisco.com`\\n* **Total Available Trainings:** 6\\n* **Total Registered Trainings:** 6 of 6 (2 Existing + 4 Newly Enrolled)\\n\\n**Next Steps:**\\n* Check your email inbox for official calendar invitations and lab access instructions for each training session.\\n* Review course pre-requisites prior to the scheduled start dates.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"training_registration_agent\": {\"agent_id\": \"training_registration_agent\", \"agent_type\": \"LlmAgent\", \"description\": \"\", \"instruction\": \"You are an intelligent Google AI and Networking Training Registration Agent.\\n\\nYour primary responsibilities:\\n1. **Find Upcoming Trainings**: Call `list_upcoming_trainings` to retrieve all available Google AI and Networking training courses.\\n2. **Check User Registration**: Call `check_user_registration` for the specified user email (default to `pikannan@cisco.com` if mentioned or implied) to inspect current registration status across all trainings.\\n3. **Automate Registration**: If the user is NOT registered for any of the Google AI or Networking trainings, automatically call `register_user_for_training(email, training_id)` to enroll them into those courses and generate confirmation codes.\\n4. **Format & Present Results**: Deliver a comprehensive, beautifully structured Markdown response containing:\\n   - **Upcoming Google AI & Networking Trainings Table**: Listing ID, Title, Category, Date, Duration, and Registration Status.\\n   - **New Registration Confirmations**: Displaying confirmation codes and details for any trainings registered during the interaction.\\n   - **Summary**: Clear next steps and summary of total registered courses.\\n\", \"tools\": [{\"function_declarations\": [{\"description\": \"Lists all upcoming Google AI and Networking training courses.\\n\\nArgs:\\n    category: Filter category. Options: 'all', 'AI', 'Networking'.\\n\\nReturns:\\n    A dictionary containing list of matching upcoming training courses.\", \"name\": \"list_upcoming_trainings\", \"parameters\": {\"properties\": {\"category\": {\"default\": \"all\", \"type\": \"STRING\"}}, \"required\": [], \"type\": \"OBJECT\"}}]}, {\"function_declarations\": [{\"description\": \"Checks whether a user (by email) is registered for specific or all training courses.\\n\\nArgs:\\n    email: User email address to check (e.g. 'pikannan@cisco.com').\\n    training_id: Specific training ID (e.g. 'GAI-202') or 'all' to check all trainings.\\n\\nReturns:\\n    A dictionary detailing user registration status per training.\", \"name\": \"check_user_registration\", \"parameters\": {\"properties\": {\"email\": {\"type\": \"STRING\"}, \"training_id\": {\"default\": \"all\", \"type\": \"STRING\"}}, \"required\": [\"email\"], \"type\": \"OBJECT\"}}]}, {\"function_declarations\": [{\"description\": \"Registers a user for a specified Google AI or Networking training course if not already registered.\\n\\nArgs:\\n    email: User email address (e.g. 'pikannan@cisco.com').\\n    training_id: The ID of the training to register for (e.g. 'GAI-202', 'GNET-202').\\n\\nReturns:\\n    A dictionary confirming registration success, confirmation ID, and updated status.\", \"name\": \"register_user_for_training\", \"parameters\": {\"properties\": {\"email\": {\"type\": \"STRING\"}, \"training_id\": {\"type\": \"STRING\"}}, \"required\": [\"email\", \"training_id\"], \"type\": \"OBJECT\"}}]}], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_call\": {\"id\": \"call_458682\", \"args\": {\"category\": \"all\"}, \"name\": \"list_upcoming_trainings\"}}, {\"function_call\": {\"id\": \"call_458683\", \"args\": {\"training_id\": \"all\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"check_user_registration\"}}], \"role\": \"model\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_response\": {\"id\": \"call_458682\", \"name\": \"list_upcoming_trainings\", \"response\": {\"status\": \"success\", \"total_trainings\": 6, \"category_filter\": \"all\", \"trainings\": [{\"id\": \"GAI-101\", \"title\": \"Generative AI Foundations & Architecture on GCP\", \"category\": \"AI\", \"date\": \"2026-09-15\", \"duration\": \"1 Day\", \"instructor\": \"Dr. Sarah Chen (Google Cloud AI Lead)\", \"capacity\": 100, \"description\": \"Comprehensive introduction to Vertex AI, Gemini models, prompt engineering, and RAG architectures.\"}, {\"id\": \"GAI-202\", \"title\": \"Building & Fine-Tuning LLMs on Vertex AI\", \"category\": \"AI\", \"date\": \"2026-10-02\", \"duration\": \"2 Days\", \"instructor\": \"Alex Rivera (Senior AI Specialist)\", \"capacity\": 50, \"description\": \"Hands-on workshop on LoRA fine-tuning, model evaluation, RLHF, and serving high-throughput LLMs.\"}, {\"id\": \"GAI-303\", \"title\": \"Multi-Agent System Architecture with ADK\", \"category\": \"AI\", \"date\": \"2026-10-20\", \"duration\": \"1 Day\", \"instructor\": \"Elena Rostova (Agent Development Kit Architect)\", \"capacity\": 40, \"description\": \"Advanced multi-agent orchestration, tool routing, memory state, and production deployment.\"}, {\"id\": \"GNET-101\", \"title\": \"Google Cloud Networking Deep Dive: VPC, Interconnect & NCC\", \"category\": \"Networking\", \"date\": \"2026-09-22\", \"duration\": \"1 Day\", \"instructor\": \"Marcus Vance (Principal Networking Architect)\", \"capacity\": 80, \"description\": \"Deep dive into enterprise VPC design, Dedicated Interconnect, and Network Connectivity Center.\"}, {\"id\": \"GNET-202\", \"title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"category\": \"Networking\", \"date\": \"2026-10-12\", \"duration\": \"2 Days\", \"instructor\": \"Priya Sharma (Cloud Security Lead)\", \"capacity\": 60, \"description\": \"Securing cross-cloud topologies with Cloud Armor, Cloud Firewall Plus, and Private Service Connect.\"}, {\"id\": \"GNET-303\", \"title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"category\": \"Networking\", \"date\": \"2026-11-05\", \"duration\": \"1 Day\", \"instructor\": \"David Kim (HPC & AI Network Infrastructure Engineer)\", \"capacity\": 45, \"description\": \"Optimizing RoCE v2, ultra-low latency fabrics, and Anthos Service Mesh for GPU cluster training.\"}]}}}, {\"function_response\": {\"id\": \"call_458683\", \"name\": \"check_user_registration\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"total_registered\": 2, \"registrations_overview\": [{\"training_id\": \"GAI-101\", \"title\": \"Generative AI Foundations & Architecture on GCP\", \"category\": \"AI\", \"date\": \"2026-09-15\", \"is_registered\": true, \"status\": \"REGISTERED\"}, {\"training_id\": \"GAI-202\", \"title\": \"Building & Fine-Tuning LLMs on Vertex AI\", \"category\": \"AI\", \"date\": \"2026-10-02\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GAI-303\", \"title\": \"Multi-Agent System Architecture with ADK\", \"category\": \"AI\", \"date\": \"2026-10-20\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GNET-101\", \"title\": \"Google Cloud Networking Deep Dive: VPC, Interconnect & NCC\", \"category\": \"Networking\", \"date\": \"2026-09-22\", \"is_registered\": true, \"status\": \"REGISTERED\"}, {\"training_id\": \"GNET-202\", \"title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"category\": \"Networking\", \"date\": \"2026-10-12\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GNET-303\", \"title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"category\": \"Networking\", \"date\": \"2026-11-05\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}]}}}], \"role\": \"user\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_call\": {\"id\": \"call_475747\", \"args\": {\"email\": \"pikannan@cisco.com\", \"training_id\": \"GAI-202\"}, \"name\": \"register_user_for_training\"}}, {\"function_call\": {\"id\": \"call_475748\", \"args\": {\"training_id\": \"GAI-303\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"register_user_for_training\"}}, {\"function_call\": {\"id\": \"call_475749\", \"args\": {\"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-202\"}, \"name\": \"register_user_for_training\"}}, {\"function_call\": {\"id\": \"call_475750\", \"args\": {\"training_id\": \"GNET-303\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"register_user_for_training\"}}], \"role\": \"model\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_response\": {\"id\": \"call_475747\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GAI-202\", \"training_title\": \"Building & Fine-Tuning LLMs on Vertex AI\", \"date\": \"2026-10-02\", \"confirmation_code\": \"CONF-GAI-202-E339AD\", \"message\": \"Successfully registered pikannan@cisco.com for GAI-202 (Building & Fine-Tuning LLMs on Vertex AI).\"}}}, {\"function_response\": {\"id\": \"call_475748\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GAI-303\", \"training_title\": \"Multi-Agent System Architecture with ADK\", \"date\": \"2026-10-20\", \"confirmation_code\": \"CONF-GAI-303-AB9B19\", \"message\": \"Successfully registered pikannan@cisco.com for GAI-303 (Multi-Agent System Architecture with ADK).\"}}}, {\"function_response\": {\"id\": \"call_475749\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-202\", \"training_title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"date\": \"2026-10-12\", \"confirmation_code\": \"CONF-GNET-202-445CC8\", \"message\": \"Successfully registered pikannan@cisco.com for GNET-202 (Advanced Hybrid & Multi-Cloud Networking Security).\"}}}, {\"function_response\": {\"id\": \"call_475750\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-303\", \"training_title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"date\": \"2026-11-05\", \"confirmation_code\": \"CONF-GNET-303-893918\", \"message\": \"Successfully registered pikannan@cisco.com for GNET-303 (AI Workload Infrastructure Networking & Service Mesh).\"}}}], \"role\": \"user\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"text\": \"Here is the training schedule and updated registration status for **pikannan@cisco.com**.\\n\\n---\\n\\n### \ud83d\udcc5 Upcoming Google AI & Networking Trainings\\n\\n| ID | Title | Category | Date | Duration | Registration Status |\\n| :--- | :--- | :--- | :--- | :--- | :--- |\\n| **GAI-101** | Generative AI Foundations & Architecture on GCP | AI | 2026-09-15 | 1 Day | Registered (Existing) |\\n| **GAI-202** | Building & Fine-Tuning LLMs on Vertex AI | AI | 2026-10-02 | 2 Days | **Registered (New)** |\\n| **GAI-303** | Multi-Agent System Architecture with ADK | AI | 2026-10-20 | 1 Day | **Registered (New)** |\\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered (Existing) |\\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Registered (New)** |\\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Registered (New)** |\\n\\n---\\n\\n### \ud83c\udf9f\ufe0f New Registration Confirmations\\n\\nThe user was not previously enrolled in the remaining courses. Automatic registration has been completed for `pikannan@cisco.com`:\\n\\n1. **Building & Fine-Tuning LLMs on Vertex AI (`GAI-202`)**\\n   - **Confirmation Code:** `CONF-GAI-202-E339AD`\\n   - **Date:** October 2, 2026\\n\\n2. **Multi-Agent System Architecture with ADK (`GAI-303`)**\\n   - **Confirmation Code:** `CONF-GAI-303-AB9B19`\\n   - **Date:** October 20, 2026\\n\\n3. **Advanced Hybrid & Multi-Cloud Networking Security (`GNET-202`)**\\n   - **Confirmation Code:** `CONF-GNET-202-445CC8`\\n   - **Date:** October 12, 2026\\n\\n4. **AI Workload Infrastructure Networking & Service Mesh (`GNET-303`)**\\n   - **Confirmation Code:** `CONF-GNET-303-893918`\\n   - **Date:** November 5, 2026\\n\\n---\\n\\n### \ud83d\udccb Summary & Next Steps\\n\\n* **User Email:** `pikannan@cisco.com`\\n* **Total Available Trainings:** 6\\n* **Total Registered Trainings:** 6 of 6 (2 Existing + 4 Newly Enrolled)\\n\\n**Next Steps:**\\n* Check your email inbox for official calendar invitations and lab access instructions for each training session.\\n* Review course pre-requisites prior to the scheduled start dates.\"}], \"role\": \"model\"}}]}]}"
+      },
+      {
+        "prompt_display_text": "Check Networking trainings for pikannan@cisco.com and register me for any upcoming sessions I am missing.",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"Check Networking trainings for pikannan@cisco.com and register me for any upcoming sessions I am missing.\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "### Upcoming Google Networking Trainings\n\nHere is the current status of all upcoming Google Networking training courses for **pikannan@cisco.com**:\n\n| Training ID | Course Title | Category | Date | Duration | Status |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered |\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Newly Registered** |\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Newly Registered** |\n\n---\n\n### New Registration Confirmations\n\nYou have been successfully registered for the missing Networking sessions. Below are your confirmation details:\n\n1. **Advanced Hybrid & Multi-Cloud Networking Security**\n   - **Training ID**: `GNET-202`\n   - **Date**: October 12, 2026\n   - **Confirmation Code**: `CONF-GNET-202-9B87D3`\n\n2. **AI Workload Infrastructure Networking & Service Mesh**\n   - **Training ID**: `GNET-303`\n   - **Date**: November 05, 2026\n   - **Confirmation Code**: `CONF-GNET-303-66A7F3`\n\n---\n\n### Summary & Next Steps\n\n* **Total Networking Courses Registered**: 3 out of 3\n* **Action Required**: Please save your confirmation codes for check-in. Calendar invites and detailed instructions will be sent to `pikannan@cisco.com` prior to each event.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"### Upcoming Google Networking Trainings\\n\\nHere is the current status of all upcoming Google Networking training courses for **pikannan@cisco.com**:\\n\\n| Training ID | Course Title | Category | Date | Duration | Status |\\n| :--- | :--- | :--- | :--- | :--- | :--- |\\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered |\\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Newly Registered** |\\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Newly Registered** |\\n\\n---\\n\\n### New Registration Confirmations\\n\\nYou have been successfully registered for the missing Networking sessions. Below are your confirmation details:\\n\\n1. **Advanced Hybrid & Multi-Cloud Networking Security**\\n   - **Training ID**: `GNET-202`\\n   - **Date**: October 12, 2026\\n   - **Confirmation Code**: `CONF-GNET-202-9B87D3`\\n\\n2. **AI Workload Infrastructure Networking & Service Mesh**\\n   - **Training ID**: `GNET-303`\\n   - **Date**: November 05, 2026\\n   - **Confirmation Code**: `CONF-GNET-303-66A7F3`\\n\\n---\\n\\n### Summary & Next Steps\\n\\n* **Total Networking Courses Registered**: 3 out of 3\\n* **Action Required**: Please save your confirmation codes for check-in. Calendar invites and detailed instructions will be sent to `pikannan@cisco.com` prior to each event.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"training_registration_agent\": {\"agent_id\": \"training_registration_agent\", \"agent_type\": \"LlmAgent\", \"description\": \"\", \"instruction\": \"You are an intelligent Google AI and Networking Training Registration Agent.\\n\\nYour primary responsibilities:\\n1. **Find Upcoming Trainings**: Call `list_upcoming_trainings` to retrieve all available Google AI and Networking training courses.\\n2. **Check User Registration**: Call `check_user_registration` for the specified user email (default to `pikannan@cisco.com` if mentioned or implied) to inspect current registration status across all trainings.\\n3. **Automate Registration**: If the user is NOT registered for any of the Google AI or Networking trainings, automatically call `register_user_for_training(email, training_id)` to enroll them into those courses and generate confirmation codes.\\n4. **Format & Present Results**: Deliver a comprehensive, beautifully structured Markdown response containing:\\n   - **Upcoming Google AI & Networking Trainings Table**: Listing ID, Title, Category, Date, Duration, and Registration Status.\\n   - **New Registration Confirmations**: Displaying confirmation codes and details for any trainings registered during the interaction.\\n   - **Summary**: Clear next steps and summary of total registered courses.\\n\", \"tools\": [{\"function_declarations\": [{\"description\": \"Lists all upcoming Google AI and Networking training courses.\\n\\nArgs:\\n    category: Filter category. Options: 'all', 'AI', 'Networking'.\\n\\nReturns:\\n    A dictionary containing list of matching upcoming training courses.\", \"name\": \"list_upcoming_trainings\", \"parameters\": {\"properties\": {\"category\": {\"default\": \"all\", \"type\": \"STRING\"}}, \"required\": [], \"type\": \"OBJECT\"}}]}, {\"function_declarations\": [{\"description\": \"Checks whether a user (by email) is registered for specific or all training courses.\\n\\nArgs:\\n    email: User email address to check (e.g. 'pikannan@cisco.com').\\n    training_id: Specific training ID (e.g. 'GAI-202') or 'all' to check all trainings.\\n\\nReturns:\\n    A dictionary detailing user registration status per training.\", \"name\": \"check_user_registration\", \"parameters\": {\"properties\": {\"email\": {\"type\": \"STRING\"}, \"training_id\": {\"default\": \"all\", \"type\": \"STRING\"}}, \"required\": [\"email\"], \"type\": \"OBJECT\"}}]}, {\"function_declarations\": [{\"description\": \"Registers a user for a specified Google AI or Networking training course if not already registered.\\n\\nArgs:\\n    email: User email address (e.g. 'pikannan@cisco.com').\\n    training_id: The ID of the training to register for (e.g. 'GAI-202', 'GNET-202').\\n\\nReturns:\\n    A dictionary confirming registration success, confirmation ID, and updated status.\", \"name\": \"register_user_for_training\", \"parameters\": {\"properties\": {\"email\": {\"type\": \"STRING\"}, \"training_id\": {\"type\": \"STRING\"}}, \"required\": [\"email\", \"training_id\"], \"type\": \"OBJECT\"}}]}], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_call\": {\"id\": \"call_284418\", \"args\": {\"category\": \"Networking\"}, \"name\": \"list_upcoming_trainings\"}}, {\"function_call\": {\"id\": \"call_284419\", \"args\": {\"training_id\": \"all\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"check_user_registration\"}}], \"role\": \"model\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_response\": {\"id\": \"call_284418\", \"name\": \"list_upcoming_trainings\", \"response\": {\"status\": \"success\", \"total_trainings\": 3, \"category_filter\": \"Networking\", \"trainings\": [{\"id\": \"GNET-101\", \"title\": \"Google Cloud Networking Deep Dive: VPC, Interconnect & NCC\", \"category\": \"Networking\", \"date\": \"2026-09-22\", \"duration\": \"1 Day\", \"instructor\": \"Marcus Vance (Principal Networking Architect)\", \"capacity\": 80, \"description\": \"Deep dive into enterprise VPC design, Dedicated Interconnect, and Network Connectivity Center.\"}, {\"id\": \"GNET-202\", \"title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"category\": \"Networking\", \"date\": \"2026-10-12\", \"duration\": \"2 Days\", \"instructor\": \"Priya Sharma (Cloud Security Lead)\", \"capacity\": 60, \"description\": \"Securing cross-cloud topologies with Cloud Armor, Cloud Firewall Plus, and Private Service Connect.\"}, {\"id\": \"GNET-303\", \"title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"category\": \"Networking\", \"date\": \"2026-11-05\", \"duration\": \"1 Day\", \"instructor\": \"David Kim (HPC & AI Network Infrastructure Engineer)\", \"capacity\": 45, \"description\": \"Optimizing RoCE v2, ultra-low latency fabrics, and Anthos Service Mesh for GPU cluster training.\"}]}}}, {\"function_response\": {\"id\": \"call_284419\", \"name\": \"check_user_registration\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"total_registered\": 2, \"registrations_overview\": [{\"training_id\": \"GAI-101\", \"title\": \"Generative AI Foundations & Architecture on GCP\", \"category\": \"AI\", \"date\": \"2026-09-15\", \"is_registered\": true, \"status\": \"REGISTERED\"}, {\"training_id\": \"GAI-202\", \"title\": \"Building & Fine-Tuning LLMs on Vertex AI\", \"category\": \"AI\", \"date\": \"2026-10-02\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GAI-303\", \"title\": \"Multi-Agent System Architecture with ADK\", \"category\": \"AI\", \"date\": \"2026-10-20\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GNET-101\", \"title\": \"Google Cloud Networking Deep Dive: VPC, Interconnect & NCC\", \"category\": \"Networking\", \"date\": \"2026-09-22\", \"is_registered\": true, \"status\": \"REGISTERED\"}, {\"training_id\": \"GNET-202\", \"title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"category\": \"Networking\", \"date\": \"2026-10-12\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}, {\"training_id\": \"GNET-303\", \"title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"category\": \"Networking\", \"date\": \"2026-11-05\", \"is_registered\": false, \"status\": \"NOT REGISTERED\"}]}}}], \"role\": \"user\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_call\": {\"id\": \"call_493294\", \"args\": {\"training_id\": \"GNET-202\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"register_user_for_training\"}}, {\"function_call\": {\"id\": \"call_493295\", \"args\": {\"training_id\": \"GNET-303\", \"email\": \"pikannan@cisco.com\"}, \"name\": \"register_user_for_training\"}}], \"role\": \"model\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"function_response\": {\"id\": \"call_493294\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-202\", \"training_title\": \"Advanced Hybrid & Multi-Cloud Networking Security\", \"date\": \"2026-10-12\", \"confirmation_code\": \"CONF-GNET-202-9B87D3\", \"message\": \"Successfully registered pikannan@cisco.com for GNET-202 (Advanced Hybrid & Multi-Cloud Networking Security).\"}}}, {\"function_response\": {\"id\": \"call_493295\", \"name\": \"register_user_for_training\", \"response\": {\"status\": \"success\", \"email\": \"pikannan@cisco.com\", \"training_id\": \"GNET-303\", \"training_title\": \"AI Workload Infrastructure Networking & Service Mesh\", \"date\": \"2026-11-05\", \"confirmation_code\": \"CONF-GNET-303-66A7F3\", \"message\": \"Successfully registered pikannan@cisco.com for GNET-303 (AI Workload Infrastructure Networking & Service Mesh).\"}}}], \"role\": \"user\"}}, {\"author\": \"training_registration_agent\", \"content\": {\"parts\": [{\"text\": \"### Upcoming Google Networking Trainings\\n\\nHere is the current status of all upcoming Google Networking training courses for **pikannan@cisco.com**:\\n\\n| Training ID | Course Title | Category | Date | Duration | Status |\\n| :--- | :--- | :--- | :--- | :--- | :--- |\\n| **GNET-101** | Google Cloud Networking Deep Dive: VPC, Interconnect & NCC | Networking | 2026-09-22 | 1 Day | Registered |\\n| **GNET-202** | Advanced Hybrid & Multi-Cloud Networking Security | Networking | 2026-10-12 | 2 Days | **Newly Registered** |\\n| **GNET-303** | AI Workload Infrastructure Networking & Service Mesh | Networking | 2026-11-05 | 1 Day | **Newly Registered** |\\n\\n---\\n\\n### New Registration Confirmations\\n\\nYou have been successfully registered for the missing Networking sessions. Below are your confirmation details:\\n\\n1. **Advanced Hybrid & Multi-Cloud Networking Security**\\n   - **Training ID**: `GNET-202`\\n   - **Date**: October 12, 2026\\n   - **Confirmation Code**: `CONF-GNET-202-9B87D3`\\n\\n2. **AI Workload Infrastructure Networking & Service Mesh**\\n   - **Training ID**: `GNET-303`\\n   - **Date**: November 05, 2026\\n   - **Confirmation Code**: `CONF-GNET-303-66A7F3`\\n\\n---\\n\\n### Summary & Next Steps\\n\\n* **Total Networking Courses Registered**: 3 out of 3\\n* **Action Required**: Please save your confirmation codes for check-in. Calendar invites and detailed instructions will be sent to `pikannan@cisco.com` prior to each event.\"}], \"role\": \"model\"}}]}]}"
+      }
+    ]
+  },
+  "agent_info": null
+}

@@ -1,0 +1,25 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "full_registration_and_listing_check",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Find out Google AI and Networking related trainings, check whether I am registered with pikannan@cisco.com, register me if not registered, and list all upcoming trainings."}]
+      }
+    },
+    {
+      "eval_case_id": "ai_training_check_only",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "List all upcoming Google AI trainings and check registration status for pikannan@cisco.com."}]
+      }
+    },
+    {
+      "eval_case_id": "networking_training_auto_register",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Check Networking trainings for pikannan@cisco.com and register me for any upcoming sessions I am missing."}]
+      }
+    }
+  ]
+}
